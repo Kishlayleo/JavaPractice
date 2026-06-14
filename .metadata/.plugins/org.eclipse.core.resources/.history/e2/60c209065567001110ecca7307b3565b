@@ -1,0 +1,26 @@
+package com.practice.test;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class LaunchUrl {
+
+	public static void main(String[] args) {
+		
+		System.setProperty("Webdriver.chrome.driver", "D:\\projects\\automation\\Myspace_automation\\Drivers\\chromedriver-win64\\chromedriver-win64.exe");
+		WebDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		driver.get("https://populationmatters.org/lp-the-facts/?gad_source=1&gad_campaignid=22363513573&gbraid=0AAAAADyIiKCKgkn4_i_2su9YMhBW1h_uj&gclid=Cj0KCQjw_7PRBhDcARIsAMjV7jnznkmjbXjhMM-KE1-DO48Vfd0FghM2COxy7QCX32h4srqWp9X0Zw4aAnA5EALw_wcB");
+		
+		String birthcount = driver.findElement(By.xpath("//p[@class='population-counter']")).getText();
+		System.out.println(birthcount);
+		
+		driver.quit();
+
+	}
+
+}
