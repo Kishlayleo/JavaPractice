@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<config date="1779565614928" transient="false">
+<config date="1782065870787" transient="false">
 	<site updateable="true" url="file:/C:/Users/Kishlay Kumar/.p2/pool/" enabled="true" policy="MANAGED-ONLY">
 		<feature id="org.eclipse.mylyn.reviews.feature" version="4.10.0.v20260106-1815" url="features/org.eclipse.mylyn.reviews.feature_4.10.0.v20260106-1815/" plugin-identifier="org.eclipse.mylyn.reviews.core">
 		</feature>
@@ -10,6 +10,10 @@
 		<feature id="org.eclipse.jgit" version="7.6.0.202603022253-r" url="features/org.eclipse.jgit_7.6.0.202603022253-r/">
 		</feature>
 		<feature id="org.eclipse.mylyn.commons.repositories.feature" version="4.10.0.v20260106-1815" url="features/org.eclipse.mylyn.commons.repositories.feature_4.10.0.v20260106-1815/" plugin-identifier="org.eclipse.mylyn.commons.core">
+		</feature>
+		<feature id="org.testng.eclipse" version="7.11.0.202503091801" url="features/org.testng.eclipse_7.11.0.202503091801/">
+		</feature>
+		<feature id="org.testng.eclipse.maven.feature" version="7.11.0.202503091801" url="features/org.testng.eclipse.maven.feature_7.11.0.202503091801/">
 		</feature>
 		<feature id="org.eclipse.jgit.gpg.bc" version="7.6.0.202603022253-r" url="features/org.eclipse.jgit.gpg.bc_7.6.0.202603022253-r/">
 		</feature>
@@ -96,6 +100,8 @@
 		<feature id="org.eclipse.jgit.http.apache" version="7.6.0.202603022253-r" url="features/org.eclipse.jgit.http.apache_7.6.0.202603022253-r/">
 		</feature>
 		<feature id="org.eclipse.mylyn.commons.feature" version="4.10.0.v20260106-1815" url="features/org.eclipse.mylyn.commons.feature_4.10.0.v20260106-1815/" plugin-identifier="org.eclipse.mylyn.commons.core">
+		</feature>
+		<feature id="org.testng.p2.feature" version="7.11.0.r202503091654" url="features/org.testng.p2.feature_7.11.0.r202503091654/">
 		</feature>
 		<feature id="org.eclipse.wildwebdeveloper.xml.feature" version="1.3.8.202511131403" url="features/org.eclipse.wildwebdeveloper.xml.feature_1.3.8.202511131403/">
 		</feature>

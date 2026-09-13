@@ -8,6 +8,7 @@ biz.aQute.bnd.util,7.2.1.202601121903,file:/C:/Users/Kishlay%20Kumar/.p2/pool/pl
 biz.aQute.bndlib,7.2.1.202601121903,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/biz.aQute.bndlib_7.2.1.202601121903.jar,4,false
 ch.qos.logback.classic,1.5.32,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/ch.qos.logback.classic_1.5.32.jar,2,true
 ch.qos.logback.core,1.5.32,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/ch.qos.logback.core_1.5.32.jar,4,false
+com.beust.jcommander,1.83.0,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/com.beust.jcommander_1.83.0.jar,4,false
 com.github.weisj.jsvg,2.0.0,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/com.github.weisj.jsvg_2.0.0.jar,4,false
 com.google.gson,2.13.2,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/com.google.gson_2.13.2.jar,4,false
 com.google.guava,33.5.0.jre,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/com.google.guava_33.5.0.jre.jar,4,false
@@ -531,5 +532,10 @@ org.osgi.util.xml,1.0.2.202109301733,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plu
 org.sat4j.core,2.3.6.v20201214,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/org.sat4j.core_2.3.6.v20201214.jar,4,false
 org.sat4j.pb,2.3.6.v20201214,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/org.sat4j.pb_2.3.6.v20201214.jar,4,false
 org.snakeyaml.engine,2.10.0,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/org.snakeyaml.engine_2.10.0.jar,4,false
+org.testng,7.11.0.r202503091654,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/org.testng_7.11.0.r202503091654.jar,4,false
+org.testng.eclipse,7.11.0.202503091801,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/org.testng.eclipse_7.11.0.202503091801.jar,4,false
+org.testng.eclipse.maven,7.11.0.202503091801,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/org.testng.eclipse.maven_7.11.0.202503091801.jar,4,false
 org.tukaani.xz,1.11.0,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/org.tukaani.xz_1.11.0.jar,4,false
+org.webjars.jquery,3.7.1,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/org.webjars.jquery_3.7.1.jar,4,false
+org.yaml.snakeyaml,2.2.0,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/org.yaml.snakeyaml_2.2.0.jar,4,false
 slf4j.api,2.0.18,file:/C:/Users/Kishlay%20Kumar/.p2/pool/plugins/slf4j.api_2.0.18.jar,4,false

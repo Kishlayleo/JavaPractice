@@ -2,6 +2,8 @@
 <section name="Workbench">
 	<section name="MavenProjectWizardLocationPage">
 		<list key="location">
+			<item value="D:\projects\automation\eclipse\"/>
+			<item value="D:\projects\automation\eclipse\Myspace_automation"/>
 			<item value="D:\projects\automation\eclipse"/>
 		</list>
 		<list key="projectNameTemplate">
@@ -26,13 +28,13 @@
 	</section>
 	<section name="Maven2ProjectWizardArchifactPage">
 		<list key="package">
-			<item value="com.myspace.automation.Myspace_automation"/>
+			<item value="AutomationProject.OrangeHRM"/>
 		</list>
 		<list key="groupId">
-			<item value="com.myspace.automation"/>
+			<item value="AutomationProject"/>
 		</list>
 		<list key="artifactId">
-			<item value="Myspace_automation"/>
+			<item value="OrangeHRM"/>
 		</list>
 		<list key="projectNameTemplate">
 			<item value="[artifactId]"/>

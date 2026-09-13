@@ -1,3 +1,2 @@
-2026/06/14-17:46:47.720 59d0 Reusing MANIFEST D:\projects\automation\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Session Storage/MANIFEST-000001
-2026/06/14-17:46:47.721 59d0 Recovering log #3
-2026/06/14-17:46:47.724 59d0 Reusing old log D:\projects\automation\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Session Storage/000003.log 
+2026/07/25-10:49:49.628 439c Creating DB D:\projects\automation\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Session Storage since it was missing.
+2026/07/25-10:49:49.660 439c Reusing MANIFEST D:\projects\automation\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Session Storage/MANIFEST-000001
